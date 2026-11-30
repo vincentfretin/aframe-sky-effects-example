@@ -7,9 +7,3 @@ AFRAME.registerComponent('sky-recenter', {
     this.el.addEventListener('sky-coaching-overlay.hide', recenter)
   },
 })
-
-const xrloaded = () => {
-  document.body.insertAdjacentHTML('beforeend', require('./scene.html'))
-}
-
-window.XR8 ? xrloaded() : window.addEventListener('xrloaded', xrloaded, {once: true})
